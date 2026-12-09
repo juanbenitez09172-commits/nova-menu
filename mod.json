@@ -1,0 +1,19 @@
+{
+    "geode": "6.0.0",
+    "gd": {
+        "win": "2.2091",
+        "android": "2.2091"
+    },
+    "id": "tunombre.nova-menu",
+    "name": "Nova Menu",
+    "version": "v1.0.0",
+    "developer": "TuNombre",
+    "description": "Mod menu con safe mode automatico.",
+    "settings": {
+        "toggle-menu": {
+            "type": "keybind",
+            "name": "Abrir / cerrar menu",
+            "default": "Tab"
+        }
+    }
+}
