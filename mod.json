@@ -1,0 +1,22 @@
+{
+    "geode": "6.0.0",
+    "gd": {
+        "win": "2.2091",
+        "android": "2.2091"
+    },
+    "id": "tunombre.nova-menu",
+    "name": "Nova Menu",
+    "version": "v1.0.0",
+    "developer": "TuNombre",
+    "description": "Mod menu de ventanas flotantes con safe mode automatico.",
+    "resources": {
+        "files": ["resources/Roboto-Medium.ttf"]
+    },
+    "settings": {
+        "toggle-menu": {
+            "type": "keybind",
+            "name": "Abrir / cerrar menu",
+            "default": "Tab"
+        }
+    }
+}
